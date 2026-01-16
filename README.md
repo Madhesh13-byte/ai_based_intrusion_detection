@@ -1,5 +1,7 @@
-# AI-Based Network Intrusion Detection System
 
+
+# AI-Based Network Intrusion Detection System
+🔗 [Live Demo](https://aibasedintrusiondetection-altl6e2ao8ppohoj26oyvl.streamlit.app/)
 A comprehensive machine learning-based network intrusion detection system built with Python and Streamlit.
 
 ## Features
